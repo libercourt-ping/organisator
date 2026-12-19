@@ -67,6 +67,7 @@ class Equipe {
   static showTeam(containers) {
     const childrenToDelete = Array.from(containers.children);
     childrenToDelete.forEach((el) => el.remove());
+    Equipe.sortEquipes();
     Equipe.all.forEach((tm) => {
       const team = document.createElement("div");
       const titleTeam = document.createElement("div");
@@ -124,8 +125,8 @@ class Equipe {
           el.players.includes(player),
         );
         previousZone.removePlayer(player);
-        Equipe.sortEquipes();
         equipe.addPlayer(player);
+        Equipe.sortEquipes();
       }
       zone.appendChild(carte);
     }
