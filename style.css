@@ -1,0 +1,87 @@
+body {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+h1 {
+  text-align: center;
+  background-color: #1c1c1c;
+  margin: 0;
+  padding: 0.5rem;
+  top: 0;
+  color: wheat;
+  font-family: cursive;
+}
+
+#mainContainer {
+  display: flex;
+  width: 100%;
+  background-color: red;
+  justify-content: space-evenly;
+  flex: 1;
+}
+
+#containers {
+  display: flex;
+  width: 90%;
+  background-color: wheat;
+  justify-content: space-evenly;
+}
+
+#tools {
+  display: flex;
+  flex-direction: column;
+  width: 10%;
+  background-color: #1c1c1c;
+  gap: 0.5rem;
+  align-items: center;
+  & > * {
+    width: 60%;
+  }
+}
+
+.zone {
+  min-height: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border: 1px solid black;
+  border-radius: 15px;
+  padding: 0.25rem;
+  width: 12rem;
+  max-height: 95%;
+  overflow: scroll;
+}
+
+.card {
+  background-color: white;
+  cursor: alias;
+  border-radius: 20px;
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  flex-direction: column;
+  align-items: center;
+
+  &:has(*.full) {
+    background-color: greenyellow;
+  }
+
+  &:has(*.empty) {
+    background-color: darkred;
+    color: white;
+  }
+
+  &:has(*.unfull) {
+    background-color: yellow;
+  }
+
+  &:has(*.random) {
+    background-color: orange;
+  }
+}
