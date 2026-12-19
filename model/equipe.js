@@ -50,21 +50,21 @@ class Equipe {
       if (b.players.length > 0 && a.players.length == 0 ) {
         return 1;
       }
-      if (a.players.length == 0 && b.players.length == 0 ) {
-        return a.name.localeCompare(b.name);
-      }
-      if (a.players.length > 0 && b.players.length > 0 ) {
+      if ((a.players.length == 0 && b.players.length == 0) || (a.players.length > 0 && b.players.length > 0 )) {
+        if (a.division && !b.division) {
+          return 1;
+        }
+        if (b.division && !a.division) {
+          return -1;
+        }
         return a.name.localeCompare(b.name);
       }
       return 0;
     });
   }
 
-  /**
-   *
-   * @param {HTMLElement} containers
-   */
-  static showTeam(containers) {
+  static showTeam() {
+    const containers = document.getElementById("containers");
     const childrenToDelete = Array.from(containers.children);
     childrenToDelete.forEach((el) => el.remove());
     Equipe.sortEquipes();
@@ -126,7 +126,7 @@ class Equipe {
         );
         previousZone.removePlayer(player);
         equipe.addPlayer(player);
-        Equipe.sortEquipes();
+        Equipe.showTeam();
       }
       zone.appendChild(carte);
     }
