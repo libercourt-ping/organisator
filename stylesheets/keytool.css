@@ -1,0 +1,21 @@
+.keytool {
+  position: absolute;
+  top: -50%;
+  left: 0;
+  transform: translateX(-50%);
+  background-color: #1c1c1c;
+  color: wheat;
+  padding: 0.5rem;
+  text-transform: uppercase;
+  border-radius: 100%;
+  display: none;
+}
+
+#tools {
+  display: flex;
+  flex-direction: column;
+  width: 10%;
+  background-color: #1c1c1c;
+  gap: 0.5rem;
+  align-items: center;
+}

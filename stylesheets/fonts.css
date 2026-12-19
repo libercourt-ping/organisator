@@ -1,0 +1,21 @@
+@font-face {
+  font-family: "Resume";
+  src: url("../fonts/Nasalization\ Rg.otf");
+}
+
+select,
+option {
+  font-family: "Resume", cursive, system-ui !important;
+}
+
+@supports (appearance: base-select) {
+  select,
+  select::picker(select) {
+    appearance: base-select;
+    font-family: "Resume" !important;
+  }
+}
+
+* {
+  font-family: "Resume";
+}

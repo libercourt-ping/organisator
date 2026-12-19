@@ -4,17 +4,42 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Organisator</title>
-    <script src="model/joueur.js"></script>
-    <script src="model/equipe.js"></script>
-    <script src="data/equipes.js"></script>
-    <script src="data/joueurs.js"></script>
-    <script src="tools/drag-drop.js"></script>
-    <script src="tools/export.js"></script>
-    <script src="tools/import.js"></script>
-    <script src="script.js"></script>
-    <link rel="stylesheet" href="style.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/styles/default.min.css"
+    />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/languages/json.min.js"></script>
+
+    <script src="scripts/model/joueur.js"></script>
+    <script src="scripts/model/equipe.js"></script>
+    <script src="scripts/model/division.js"></script>
+    <script src="scripts/tools/drag-drop.js"></script>
+    <script src="scripts/tools/button-tools.js"></script>
+    <script src="scripts/tools/export.js"></script>
+    <script src="scripts/tools/import.js"></script>
+    <script src="scripts/tools/dialog.js"></script>
+    <script src="scripts/tools/add-player.js"></script>
+    <script src="scripts/tools/add-team.js"></script>
+    <script src="scripts/tools/update-team.js"></script>
+    <script src="scripts/tools/update-player.js"></script>
+    <script src="scripts/tools/update-title.js"></script>
+    <script src="scripts/init.js"></script>
+
+    <link rel="stylesheet" href="stylesheets/style.css" />
+    <link rel="stylesheet" href="stylesheets/fonts.css" />
+    <link rel="stylesheet" href="stylesheets/keytool.css" />
+    <link rel="stylesheet" href="stylesheets/team.css" />
+    <link rel="stylesheet" href="stylesheets/dialog.css" />
+    <link rel="stylesheet" href="stylesheets/hljs.css" />
+    <link rel="stylesheet" href="stylesheets/scrollbar.css" />
+    <link rel="shortcut icon" href="favicon.png" type="image/png" />
   </head>
   <body>
-    <h1>Organisator</h1>
+    <div class="header">
+      <img src="favicon.png" id="logo" width="50" />
+      <h1>Organisator</h1>
+    </div>
   </body>
 </html>

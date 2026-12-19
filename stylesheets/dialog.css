@@ -1,0 +1,44 @@
+.dialog {
+  border: none;
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  overflow: hidden;
+  padding: 0;
+  min-width: 500px;
+  min-height: 250px;
+
+  background-color: #6c6c6c;
+  & > h2 {
+    padding: 0.25rem 0;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    background-color: #1c1c1c;
+    color: wheat;
+    display: flex;
+    width: 100%;
+  }
+  & > div {
+    display: flex;
+    width: 60%;
+    align-items: center;
+    gap: 1rem;
+  }
+  & > form {
+    padding: 0.25rem 2rem 0.25rem 0;
+    align-items: center;
+    gap: 1rem;
+    justify-content: end;
+    margin: 0 5rem;
+    display: flex;
+    width: 100%;
+    background-color: #1c1c1c;
+  }
+  &:not([open]) {
+    display: none;
+  }
+}

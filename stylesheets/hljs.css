@@ -1,0 +1,34 @@
+/* Surcharge HLJS */
+code.hljs {
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 25px !important;
+  background-color: #fff3 !important;
+  background: repeating-linear-gradient(
+    -70deg,
+    #f5deb304,
+    #ff53,
+    #ff55 35%,
+    #3375 16%,
+    #5595 16%
+  );
+  font-family: monospace !important;
+}
+
+.hljs-string {
+  color: green;
+}
+
+.hljs-number {
+  color: darkblue;
+}
+
+.hljs-punctuation {
+  color: #5c5c5c;
+  font-weight: bold;
+  font-weight: bold;
+}
+
+.hljs-attr {
+  color: teal;
+}

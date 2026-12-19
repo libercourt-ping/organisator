@@ -1,0 +1,42 @@
+/* ==========================================================================
+   1. Règles standards modernes (Chrome 121+, Edge, Firefox)
+   ========================================================================== */
+* {
+  /* Rend la barre fine */
+  scrollbar-width: thin;
+  
+  /* 1ère couleur : le curseur (thumb) | 2ème couleur : le fond (transparent) */
+  scrollbar-color: rgba(130, 130, 130, 0.4) transparent;
+}
+
+/* ==========================================================================
+   2. Règles WebKit (Anciens Chrome, Safari, Brave, Opera)
+   ========================================================================== */
+
+/* Taille globale de la barre (largeur pour verticale, hauteur pour horizontale) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+/* Le fond de la barre (la piste) : totalement invisible */
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Le curseur qui bouge */
+::-webkit-scrollbar-thumb {
+  background-color: rgba(130, 130, 130, 0.4); /* Gris semi-transparent */
+  border-radius: 9999px; /* Bords parfaitement arrondis */
+  transition: background-color 0.2s ease;
+}
+
+/* Le curseur quand on passe la souris dessus */
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(130, 130, 130, 0.75);
+}
+
+/* Le petit carré de jonction en bas à droite (si scroll vertical + horizontal) */
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
