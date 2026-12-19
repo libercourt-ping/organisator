@@ -45,3 +45,11 @@ Joueur.all.forEach((el) => {
     unattributed.addPlayer(el);
   }
 });
+
+const _j1 = [
+  new Joueur("Florine Lavoisier"),
+  new Joueur("Hugo Dubrulle"),
+  new Joueur("Brünnhilde Stehle"),
+];
+_j1.forEach((el) => j1.addPlayer(el));
+  
