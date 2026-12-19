@@ -49,7 +49,21 @@ class Equipe {
   static showTeam(containers) {
     const childrenToDelete = Array.from(containers.children);
     childrenToDelete.forEach((el) => el.remove());
-    Equipe.all.forEach((tm) => {
+    Equipe.all.sort((a,b) => {
+      if (a.players.length > 0 && b.players.length == 0 ) {
+        return 1;
+      }
+      if (b.players.length > 0 && a.players.length == 0 ) {
+        return -1;
+      }
+      if (a.players.length == 0 && b.players.length == 0 ) {
+        return a.name.localeCompare(b.name);
+      }
+      if (a.players.length > 0 && b.players.length > 0 ) {
+        return a.name.localeCompare(b.name);
+      }
+      return 0;
+    }).forEach((tm) => {
       const team = document.createElement("div");
       const titleTeam = document.createElement("div");
       const compoTeam = document.createElement("div");
