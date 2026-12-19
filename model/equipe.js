@@ -6,7 +6,7 @@ class Equipe {
 
   /**
    *
-   * @param {string} division
+   * @param {string | null} division
    * @param {string} name
    */
   constructor(division, name) {
@@ -55,7 +55,7 @@ class Equipe {
       const compoTeam = document.createElement("div");
       compoTeam.classList.add("zone");
       compoTeam.id = "zone_" + tm.name;
-      titleTeam.innerHTML = `<span>${tm.name}</span>`;
+      titleTeam.innerHTML = tm.division ? `<span>${tm.division} - ${tm.name}</span>` : `<span>${tm.name}</span>`;
       team.appendChild(titleTeam);
       team.appendChild(compoTeam);
       containers.appendChild(team);
